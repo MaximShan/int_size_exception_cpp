@@ -21,8 +21,8 @@ int main() {
 		try{
 			word_size = function(word, bad_length);
 		}
-		catch (const char* err) {
-			std::cout << err << std::endl;
+		catch (const std::exception& e) {
+			std::cout << e.what() << std::endl;
 			break;
 		}
 		std::cout << "Длина слова " << word << " равна " << word_size << std::endl;
